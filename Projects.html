@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Projects | Amrulla Khan Patan</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Inline CSS -->
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #ffffff;
+        }
+
+        /* ================= PROJECTS SECTION ================= */
+
+        .projects-section {
+            padding: 120px 100px;
+            background: #020c1b;
+        }
+
+        .projects-container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .projects-section h2 {
+            font-size: 40px;
+            margin-bottom: 40px;
+            color: #64ffda;
+        }
+
+        .projects-section h2::after {
+            content: "";
+            width: 80px;
+            height: 4px;
+            background: #64ffda;
+            display: block;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card {
+            background: #112240;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 70px rgba(100, 255, 218, 0.35);
+        }
+
+        .project-card h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+            color: #64ffda;
+        }
+
+        .project-card p {
+            font-size: 16px;
+            color: #ccd6f6;
+            line-height: 1.6;
+        }
+
+        .project-tags {
+            margin-top: 18px;
+        }
+
+        .project-tags span {
+            display: inline-block;
+            background: rgba(100, 255, 218, 0.15);
+            color: #64ffda;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            margin: 4px 6px 0 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .projects-section {
+                padding: 80px 20px;
+            }
+
+            .projects-section h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="projects-container">
+
+            <h2>Projects</h2>
+
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <h3>Market Analysis</h3>
+                    <p>
+                        Conducted in-depth analysis of market trends and consumer
+                        behavior to support data-driven business decisions.
+                    </p>
+                    <div class="project-tags">
+                        <span>Data Analysis</span>
+                        <span>Excel</span>
+                        <span>Python</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>Captioning System for Deaf Users</h3>
+                    <p>
+                        Developed a real-time speech-to-text captioning system using
+                        speech recognition and NLP techniques.
+                    </p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>NLP</span>
+                        <span>Speech Recognition</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>Online Examination System</h3>
+                    <p>
+                        Built a web-based platform with faculty and student dashboards
+                        for managing exams and analyzing performance.
+                    </p>
+                    <div class="project-tags">
+                        <span>Java</span>
+                        <span>SQL</span>
+                        <span>Web App</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

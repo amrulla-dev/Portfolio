@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact | Amrulla Khan Patan</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Inline CSS -->
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #ffffff;
+        }
+
+        /* ================= CONTACT SECTION ================= */
+
+        .contact-section {
+            padding: 120px 100px;
+            background: linear-gradient(135deg, #f8fafc, #eef2ff);
+        }
+
+        .contact-container {
+            max-width: 1100px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .contact-info h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+            color: #1e293b;
+        }
+
+        .contact-info h2::after {
+            content: "";
+            width: 80px;
+            height: 4px;
+            background: #4f46e5;
+            display: block;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+
+        .contact-info p {
+            font-size: 18px;
+            color: #475569;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .contact-details {
+            list-style: none;
+            padding: 0;
+        }
+
+        .contact-details li {
+            background: #ffffff;
+            padding: 15px 20px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+            font-size: 16px;
+            color: #1e293b;
+        }
+
+        .contact-details b {
+            color: #4f46e5;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-form h3 {
+            font-size: 26px;
+            margin-bottom: 20px;
+            color: #1e293b;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 14px 16px;
+            margin-bottom: 18px;
+            border-radius: 10px;
+            border: 1px solid #cbd5f5;
+            font-size: 15px;
+            outline: none;
+        }
+
+        .contact-form textarea {
+            resize: none;
+            height: 120px;
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 14px;
+            background: #4f46e5;
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 600;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .contact-form button:hover {
+            background: #4338ca;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .contact-section {
+                padding: 80px 20px;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-info h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <h2>Contact Me</h2>
+                <p>
+                    Feel free to reach out for collaboration, project discussions,
+                    or job opportunities. I am always open to new connections.
+                </p>
+
+                <ul class="contact-details">
+                    <li><b>Email:</b> amrullakhan1122@gmail.com</li>
+                    <li><b>Phone:</b> 6281474763</li>
+                    <li><b>Location:</b> India</li>
+                </ul>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <h3>Send a Message</h3

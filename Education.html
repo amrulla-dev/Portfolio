@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Education | Amrulla Khan Patan</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Inline CSS -->
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #ffffff;
+        }
+
+        /* ================= EDUCATION SECTION ================= */
+
+        .education-section {
+            padding: 120px 100px;
+            background: linear-gradient(135deg, #f8fafc, #eef2ff);
+        }
+
+        .education-container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .education-section h2 {
+            font-size: 40px;
+            margin-bottom: 40px;
+            color: #1e293b;
+        }
+
+        .education-section h2::after {
+            content: "";
+            width: 80px;
+            height: 4px;
+            background: #4f46e5;
+            display: block;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+
+        /* Timeline */
+        .edu-timeline {
+            position: relative;
+            padding-left: 30px;
+            border-left: 3px solid #4f46e5;
+        }
+
+        .edu-card {
+            background: #ffffff;
+            padding: 25px 30px;
+            border-radius: 16px;
+            margin-bottom: 30px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+            position: relative;
+            transition: transform 0.3s ease;
+        }
+
+        .edu-card:hover {
+            transform: translateX(8px);
+        }
+
+        .edu-card::before {
+            content: "";
+            width: 18px;
+            height: 18px;
+            background: #4f46e5;
+            border-radius: 50%;
+            position: absolute;
+            left: -39px;
+            top: 30px;
+        }
+
+        .edu-card h3 {
+            font-size: 22px;
+            color: #1e293b;
+            margin-bottom: 6px;
+        }
+
+        .edu-card span {
+            font-size: 14px;
+            color: #64748b;
+        }
+
+        .edu-card p {
+            font-size: 16px;
+            color: #475569;
+            margin-top: 10px;
+            line-height: 1.6;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .education-section {
+                padding: 80px 20px;
+            }
+
+            .education-section h2 {
+                font-size: 32px;
+            }
+
+            .edu-timeline {
+                padding-left: 20px;
+            }
+
+            .edu-card::before {
+                left: -30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section">
+        <div class="education-container">
+
+            <h2>Education</h2>
+
+            <div class="edu-timeline">
+
+                <div class="edu-card">
+                    <h3>Master of Computer Applications (MCA)</h3>
+                    <span>Vignan Foundation of Science and Technology | 2024 – 2026</span>
+                    <p>
+                        Currently pursuing MCA with a focus on software development,
+                        databases, and modern computing technologies.
+                    </p>
+                </div>
+
+                <div class="edu-card">
+                    <h3>Bachelor of Computer Applications (BCA)</h3>
+                    <span>Annabattuni Satyanarayana Degree College, Tenali | 2020 – 2023</span>
+                    <p>
+                        Graduated with strong fundamentals in programming, databases,
+                        and web development.
+                    </p>
+                </div>
+
+                <div class="edu-card">
+                    <h3>Intermediate (12th)</h3>
+                    <span>N.R.I Junior College | 2018 – 2020</span>
+                    <p>
+                        Completed intermediate education with emphasis on mathematics
+                        and computer fundamentals.
+                    </p>
+                </div>
+
+                <div class="edu-card">
+                    <h3>Secondary School (10th)</h3>
+                    <span>Sri Devi High School, Tenali | 2018</span>
+                    <p>
+                        Developed a strong academic foundation and early interest
+                        in technology.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About | Amrulla Khan Patan</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Inline CSS -->
+    <style>
+        /* ================= ABOUT SECTION ADVANCED ================= */
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #ffffff;
+        }
+
+        .about-section {
+            padding: 120px 100px;
+            background: linear-gradient(135deg, #f8fafc, #eef2ff);
+        }
+
+        .about-container {
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 60px;
+            border-radius: 20px;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.08);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .about-container:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.12);
+        }
+
+        .about-section h2 {
+            font-size: 40px;
+            margin-bottom: 25px;
+            color: #1e293b;
+        }
+
+        .about-section h2::after {
+            content: "";
+            width: 80px;
+            height: 4px;
+            background: #4f46e5;
+            display: block;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+
+        .about-section p {
+            font-size: 18px;
+            color: #475569;
+            line-height: 1.8;
+            margin-bottom: 18px;
+        }
+
+        .about-details {
+            list-style: none;
+            margin-top: 30px;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+        }
+
+        .about-details li {
+            background: #f1f5f9;
+            padding: 15px 20px;
+            border-radius: 12px;
+            font-size: 16px;
+            color: #1e293b;
+            transition: all 0.3s ease;
+        }
+
+        .about-details li:hover {
+            background: #4f46e5;
+            color: #ffffff;
+            transform: translateY(-4px);
+        }
+
+        @media (max-width: 768px) {
+            .about-section {
+                padding: 80px 20px;
+            }
+
+            .about-container {
+                padding: 40px 25px;
+            }
+
+            .about-section h2 {
+                font-size: 32px;
+            }
+
+            .about-section p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="about-container">
+
+            <h2>About Me</h2>
+
+            <p>
+                I am <strong>Amrulla Khan Patan</strong>, a BCA graduate and currently
+                pursuing MCA. I have a strong interest in software development,
+                web technologies, and data analysis.
+            </p>
+
+            <p>
+                I have hands-on experience with Java, Python, SQL, HTML, CSS,
+                and JavaScript through academic projects and practical learning.
+            </p>
+
+            <p>
+                My career goal is to begin my professional journey in the IT industry
+                where I can apply my skills, gain real-world experience, and grow
+                as a software professional.
+            </p>
+
+            <ul class="about-details">
+                <li><b>Degree:</b> MCA (Pursuing)</li>
+                <li><b>Email:</b> amrullakhan1122@gmail.com</li>
+                <li><b>Phone:</b> 6281474763</li>
+                <li><b>Location:</b> India</li>
+            </ul>
+
+        </div>
+    </section>
+
+</body>
+</html>
